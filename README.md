@@ -52,6 +52,7 @@ Invoicing for the French e-invoicing reform (2026-2027).
 
 - **Live**: accounts, customers, products with French VAT rates, and **invoices**: drafts, VAT per rate, gap-free numbering, readiness checks, issue, cancel, overdue tracking, and **payments**: instalments, balance due, paid status, safe under concurrent requests
 - **Security**: 15-min JWT, rotating refresh tokens with reuse detection (RFC 9700), per-IP rate limiting, threat model
+- **Roles**: admin back-office with least privilege (accounts and counts, never business data), suspension, append-only audit log, last-admin guard under a row lock
 - **Quality**: 368 backend + 286 frontend + 27 end-to-end tests · 98.1 % / 96.7 % line coverage · 0 WCAG 2.1 AA violations · Lighthouse accessibility 100
 - **Architecture**: modular monolith with boundaries enforced by Spring Modulith, OpenAPI reference
 - **Delivery**: every green merge deployed **and verified in production**
