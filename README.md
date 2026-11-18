@@ -33,7 +33,7 @@ Architecture  →  Backend  →  Frontend  →  Security  →  CI/CD  →  Produ
 ```
 
 - **Nexen Tech**: designed a multi-vendor abstraction API; 4 vendors with different protocols, plugged in without touching the shared core
-- **InvoiceFlow**: e-invoicing app for French SMEs, live in production, **500+ automated tests** and **~97 % coverage**
+- **InvoiceFlow**: e-invoicing app for French SMEs, live in production, **680+ automated tests** and **~98 % coverage**
 - **DevPulse**: GitHub repository analytics, live on **Google Cloud Run**, infrastructure as code with **Terraform**
 - Comfortable with **Keycloak, OAuth2/OIDC, JWT refresh-token rotation, Vault**
 - I use **Claude Code** as a coding agent, and I only ship code I can explain
@@ -52,7 +52,7 @@ Invoicing for the French e-invoicing reform (2026-2027).
 
 - **Live**: accounts, customers, products with French VAT rates, and **invoices**: drafts, VAT per rate, gap-free numbering, readiness checks, issue, cancel, overdue tracking
 - **Security**: 15-min JWT, rotating refresh tokens with reuse detection (RFC 9700), per-IP rate limiting, threat model
-- **Quality**: 252 backend + 233 frontend + 21 end-to-end tests · 97.5 % / 96.5 % line coverage · 0 WCAG 2.1 AA violations · Lighthouse accessibility 100
+- **Quality**: 368 backend + 286 frontend + 27 end-to-end tests · 98.1 % / 96.7 % line coverage · 0 WCAG 2.1 AA violations · Lighthouse accessibility 100
 - **Architecture**: modular monolith with boundaries enforced by Spring Modulith, OpenAPI reference
 - **Delivery**: every green merge deployed **and verified in production**
 - **Next**: payments → PDF / Factur-X → AI assistant
