@@ -50,12 +50,12 @@ Architecture  →  Backend  →  Frontend  →  Security  →  CI/CD  →  Produ
 
 Invoicing for the French e-invoicing reform (2026-2027).
 
-- **Live**: accounts, customers, products with French VAT rates, and **invoices**: drafts, VAT per rate, gap-free numbering, readiness checks, issue, cancel, overdue tracking
+- **Live**: accounts, customers, products with French VAT rates, and **invoices**: drafts, VAT per rate, gap-free numbering, readiness checks, issue, cancel, overdue tracking, and **payments**: instalments, balance due, paid status, safe under concurrent requests
 - **Security**: 15-min JWT, rotating refresh tokens with reuse detection (RFC 9700), per-IP rate limiting, threat model
 - **Quality**: 368 backend + 286 frontend + 27 end-to-end tests · 98.1 % / 96.7 % line coverage · 0 WCAG 2.1 AA violations · Lighthouse accessibility 100
 - **Architecture**: modular monolith with boundaries enforced by Spring Modulith, OpenAPI reference
 - **Delivery**: every green merge deployed **and verified in production**
-- **Next**: payments → PDF / Factur-X → AI assistant
+- **Next**: AI assistant → PDF / Factur-X
 
 `Java 21` `Spring Boot 4` `Angular 21` `PostgreSQL 17` `Playwright` `Docker` `GitHub Actions`
 
