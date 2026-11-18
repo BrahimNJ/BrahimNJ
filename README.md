@@ -146,8 +146,8 @@ flowchart LR
 
 ## Right now
 
-- Finishing the **showcase** work on InvoiceFlow, then **payments** and **Factur-X** export
-- Next: an **AI assistant**: a sentence in, a draft invoice out (structured output, tests, human confirmation)
+- InvoiceFlow: **payments** and **role-based access** done; now building the **AI assistant**: a sentence in, a draft invoice out (structured output validated by business rules, tests, human confirmation)
+- Next on InvoiceFlow: **PDF** and **Factur-X** export
 - Growing **DevPulse** after branches, delivery and activity: each new analysis is specified as an issue before it is built
 - Looking for a **software engineer / fullstack** role in France
 
