@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:2563eb&height=170&section=header&text=Brahim%20NAJI&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Fullstack%20Software%20Engineer%20%C2%B7%20Java%20%C2%B7%20TypeScript&descSize=17&descAlignY=58" width="100%" alt="Brahim NAJI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:2563eb&height=170&section=header&text=Brahim%20NAJI&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Fullstack%20%26%20AI%20%C2%B7%20Java%20%C2%B7%20TypeScript%20%C2%B7%20Python&descSize=17&descAlignY=58" width="100%" alt="Brahim NAJI" />
 
 <a href="https://github.com/BrahimNJ">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=I+build+fullstack+apps+from+API+to+production;Java+21+%C2%B7+Spring+Boot+%C2%B7+Angular+%C2%B7+PostgreSQL;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Cloud+Run;Tested%2C+secured%2C+continuously+deployed;AI-assisted+%E2%80%94+always+human-reviewed" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=I+build+fullstack+apps+from+API+to+production;LLM+agents+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+Claude+API;Java+21+%C2%B7+Spring+Boot+%C2%B7+Angular+%C2%B7+PostgreSQL;TypeScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Cloud+Run;Tested%2C+secured%2C+continuously+deployed;AI-assisted+%E2%80%94+always+human-reviewed" alt="Typing intro" />
 </a>
 
 <p>
@@ -13,10 +13,11 @@
 
 <p>
   <a href="https://invoice-flow-seven-omega.vercel.app"><img src="https://img.shields.io/badge/Live-InvoiceFlow-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="InvoiceFlow live demo" /></a>
+  <a href="https://leadpilot-demo-865877702597.europe-west1.run.app"><img src="https://img.shields.io/badge/Live-LeadPilot-7C3AED?style=for-the-badge&logo=googlecloud&logoColor=white" alt="LeadPilot live demo" /></a>
   <a href="https://devpulse-865877702597.europe-west1.run.app"><img src="https://img.shields.io/badge/Live-DevPulse-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="DevPulse live demo" /></a>
 </p>
 
-<img src="https://img.shields.io/badge/Open%20to-Software%20Engineer%20roles-2563EB?style=flat-square" alt="Open to software engineer roles" />
+<img src="https://img.shields.io/badge/Open%20to-Software%20%26%20AI%20Engineer%20roles-2563EB?style=flat-square" alt="Open to software and AI engineer roles" />
 <img src="https://img.shields.io/badge/Based%20in-Paris%2C%20France-1e3a8a?style=flat-square" alt="Based in Paris, France" />
 
 </div>
@@ -33,6 +34,7 @@ Architecture  →  Backend  →  Frontend  →  Security  →  CI/CD  →  Produ
 ```
 
 - **Nexen Tech**: designed a multi-vendor abstraction API; 4 vendors with different protocols, plugged in without touching the shared core
+- **LeadPilot**: AI-powered CRM with a **RAG** memory, a **Claude agent** that cites its sources, an **MCP server** and **n8n** automations through signed webhooks, **394 tests**
 - **InvoiceFlow**: e-invoicing app for French SMEs, live in production, **680+ automated tests** and **~98 % coverage**
 - **DevPulse**: GitHub repository analytics, live on **Google Cloud Run**, infrastructure as code with **Terraform**
 - Comfortable with **Keycloak, OAuth2/OIDC, JWT refresh-token rotation, Vault**
@@ -43,6 +45,27 @@ Architecture  →  Backend  →  Frontend  →  Security  →  CI/CD  →  Produ
 ## Featured projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### [LeadPilot](https://github.com/BrahimNJ/LeadPilot)
+
+An AI-powered CRM for B2B sales teams: it keeps contacts, deals and their history, and puts an LLM to work on them.
+
+- **RAG + agent**: ask the CRM a question in plain language; a Claude agent searches it with read-only tools and answers with a citation for every claim
+- **Hybrid search**: BM25 over every note, email and deal, fused with embeddings (reciprocal rank fusion), plus similar won and lost deals for an open one
+- **MCP server**: the CRM as typed, read-only tools, resources and prompts for Claude Desktop, Claude Code or Cursor, locally (stdio) or remotely behind API keys
+- **Automation**: signed webhooks through an outbox, retries, SSRF protection, and ready-to-import **n8n** workflows (Slack alerts, weekly brief, lead intake)
+- **LLM engineering**: structured outputs, prompt injection defence, an offline fallback, and evals for the lead score and the retrieval
+- **Quality**: 394 tests · 97 % coverage · 7 ADRs · CI on PostgreSQL · deployed on Cloud Run
+- **Next**: an agent that proposes actions a salesperson approves, agent evals and observability
+
+`Python` `FastAPI` `Claude API` `MCP` `RAG` `n8n` `PostgreSQL` `Docker` `Cloud Run`
+
+[**▶ Live demo**](https://leadpilot-demo-865877702597.europe-west1.run.app) · [Source](https://github.com/BrahimNJ/LeadPilot)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -91,6 +114,14 @@ Type any public GitHub repository and see how healthy it is and how fast it ship
 <br/>
 <img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs&perline=8" alt="Java, Spring, Node.js, NestJS" />
 <img src="https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white" height="44" alt="Quarkus" />
+
+**AI & LLM**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,fastapi&perline=8" alt="Python, FastAPI" />
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" height="44" alt="Claude API" />
+<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" height="44" alt="Model Context Protocol" />
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" height="44" alt="RAG" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="44" alt="n8n" />
 
 **Frontend**
 <br/>
@@ -146,10 +177,11 @@ flowchart LR
 
 ## Right now
 
+- LeadPilot: **MCP server** shipped (v0.8 in progress); next, an **agent that proposes actions** a salesperson approves, then **agent evals** and **observability**
 - InvoiceFlow: **payments** and **role-based access** done; now building the **AI assistant**: a sentence in, a draft invoice out (structured output validated by business rules, tests, human confirmation)
 - Next on InvoiceFlow: **PDF** and **Factur-X** export
 - Growing **DevPulse** after branches, delivery and activity: each new analysis is specified as an issue before it is built
-- Looking for a **software engineer / fullstack** role in France
+- Looking for a **software engineer / fullstack / AI engineer** role in France
 
 ---
 
